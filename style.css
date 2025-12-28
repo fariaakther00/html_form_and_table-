@@ -1,0 +1,40 @@
+.wrapper{
+
+        width:80%;
+        margin:0 auto;
+        border:5px solid: black;
+}
+lable{
+	  font_size:20px;
+
+
+}
+.first_name{
+	     width:60%;
+	     hight:25px;
+	     padding:10px;
+	     font_size:20px;
+}
+
+.last_name,.email,.password,.checkbox{
+	      width:60%;
+	      hight:25px;
+	      padding:10px;
+	      font_size:20px;
+}
+
+.messege{
+	font_size:18px;
+	padding:10px;
+}
+
+
+table{
+	width:100%;
+	border:1px solid black;
+}
+th,td{
+	font-size:20px;
+	text-align:center;
+	border:1px solid black;
+}
